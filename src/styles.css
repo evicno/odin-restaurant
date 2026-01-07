@@ -1,0 +1,150 @@
+@font-face {
+    font-family: 'Cormorant';
+    src: url('./fonts/Cormorant-LightItalic.woff2') format('woff2'),
+        url('./fonts/Cormorant-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cormorant';
+    src: url('./fonts/Cormorant-Light.woff2') format('woff2'),
+        url('./fonts/Cormorant-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+
+body {
+    font-family: 'Cormorant';
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    white-space: pre-wrap;
+}
+
+header {
+    background-color: #FBE580;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+}
+
+.logo {
+    color: #980404;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    width: 120px;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0px 15px 23px -1px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    border: none;
+}
+
+h1 {
+    color: #980404;
+
+}
+
+#content {
+    background-color: #FFFDE1;
+    flex: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main {
+    flex: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.intro {
+    font-size: 25px;
+    padding: 20px 60px;
+    text-align: center;
+}
+
+.main p {
+    width: 400px;
+    font-size: 22px;
+    text-align: center;
+}
+
+figure {
+    height: 350px;
+    width: 400px;
+    flex: auto;
+}
+
+img {
+    height: 300px;
+}
+
+figcaption {
+    font-style: italic;
+    font-size: 14px;
+}
+
+footer {
+    background-color: #FBE580;
+    height: 60px;
+    text-align: center;
+    padding-top: 15px;
+}
