@@ -1,1 +1,1 @@
-# odin-rest
+# odin-restaurant

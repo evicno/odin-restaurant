@@ -62,7 +62,7 @@ function createContent() {
     content.appendChild(mainContent);
 
     return content;
-}   
+};   
 
 function createFooter() {
     const footer = document.createElement("footer");
@@ -76,11 +76,11 @@ function createFooter() {
     return footer
 }
 
-export const loadPage = () => {
+export const loadInitPage = () => {
     createHeader();
     createContent();
     const footer = createFooter();
     document.body.appendChild(footer);
 };
 
-            
+export { createContent }          
