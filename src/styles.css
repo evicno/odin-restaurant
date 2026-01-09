@@ -120,6 +120,12 @@ h1 {
     align-items: center;
 }
 
+#content[data-page="about"] {
+    flex-direction: row;
+    justify-content: center;
+    gap: 80px;
+}
+
 .main {
     flex: auto;
     display: grid;
@@ -144,8 +150,8 @@ h1 {
 figure {
     height: 350px;
     width: 400px;
-    flex: auto;
 }
+
 
 img {
     height: 300px;
@@ -154,6 +160,7 @@ img {
 figcaption {
     font-style: italic;
     font-size: 14px;
+    width: 400px;
 }
 
 footer {
@@ -190,7 +197,7 @@ footer {
 }
 
 .plate {
-    font-size: 20px;
+    font-size: 22px;
 }
 
 .entree {
@@ -218,4 +225,25 @@ footer {
     justify-self: center;
     font-size: 40px;
     font-weight: 600;
+}
+
+.icon {
+    height: 20px;
+    color: black;
+}
+
+.contact div {
+    display: flex;
+    padding: 10px;
+    font-size: 22px;
+}
+
+.address-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.icon {
+    align-self: center;
+    padding-right: 16px;
 }

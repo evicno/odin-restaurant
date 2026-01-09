@@ -53,7 +53,7 @@ function loadContent() {
     accompagnement.classList.add("accompagnement");
     addPlate(accompagnement, "Frites Maison");
     addOu(accompagnement);
-    addPlate(accompagnement, "Pommes de Terre Grenaille");
+    addPlate(accompagnement, "Pommes de Terre Grenailles");
     addOu(accompagnement);
     addPlate(accompagnement, "Purée de Patates Douces");
     main.appendChild(accompagnement);
@@ -81,5 +81,6 @@ function loadContent() {
 
 export const loadMenu = () => {
     content.replaceChildren();
+    content.setAttribute("data-page", "menu");
     loadContent();
 };

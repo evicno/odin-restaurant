@@ -30,6 +30,7 @@ function createButton(name, id) {
 
 function createContent() {
     const content = document.querySelector("#content");
+    content.setAttribute("data-page", "home");
     // Add introduction 
     const intro = document.createElement("div");
     intro.classList.add("intro");
@@ -65,13 +66,12 @@ function createContent() {
 };   
 
 function createFooter() {
-    const footer = document.createElement("footer");
+    const footer = document.querySelector("footer");
 
     // Add credit
-    const credit = document.createElement("div");
-    credit.classList.add("credit");
-    credit.textContent = "© Crédit photo : Restaurant Le Relais du Château";
-    footer.appendChild(credit);
+    const creditContent = document.createElement("p");
+    creditContent.textContent = "© Restaurant Le Relais du Château";
+    footer.appendChild(creditContent);
 
     return footer
 }
@@ -79,8 +79,7 @@ function createFooter() {
 export const loadInitPage = () => {
     createHeader();
     createContent();
-    const footer = createFooter();
-    document.body.appendChild(footer);
+    createFooter();
 };
 
 export { createContent }          
