@@ -73,7 +73,7 @@ function loadContent() {
     mail.appendChild(mailIcon);
     addInfo("braudromain@yahoo.com", mail);
     contact.appendChild(mail);
-
+    
     // Facebook
     const social = document.createElement("div");
     social.classList.add("social");
